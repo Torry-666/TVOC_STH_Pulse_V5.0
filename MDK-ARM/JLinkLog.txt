@@ -1,0 +1,67 @@
+T19BC 000:004.687   SEGGER J-Link V7.92k Log File
+T19BC 000:004.833   DLL Compiled: Oct 18 2023 14:58:31
+T19BC 000:004.842   Logging started @ 2025-11-11 03:25
+T19BC 000:004.850   Process: D:\Keil_v5\UV4\UV4.exe
+T19BC 000:004.861 - 4.857ms
+T19BC 000:004.873 JLINK_SetWarnOutHandler(...)
+T19BC 000:004.881 - 0.009ms
+T19BC 000:004.889 JLINK_OpenEx(...)
+T19BC 000:007.697   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T19BC 000:008.565   Firmware: J-Link V9 compiled May  7 2021 16:26:12
+T19BC 000:008.765   Decompressing FW timestamp took 141 us
+T19BC 000:018.252   Hardware: V9.70
+T19BC 000:018.288   S/N: 609799999
+T19BC 000:018.303   OEM: SEGGER
+T19BC 000:018.318   Feature(s): GDB, RDI, FlashBP, FlashDL, JFlash
+T19BC 000:020.376   Bootloader: (Could not read)
+T19BC 000:022.409   TELNET listener socket opened on port 19021
+T19BC 000:022.693   WEBSRV WEBSRV_Init(): Starting webserver thread(s)
+T19BC 000:022.935   WEBSRV Webserver running on local port 19080
+T19BC 000:023.148   Looking for J-Link GUI Server exe at: D:\Keil_v5\ARM\Segger\JLinkGUIServer.exe
+T19BC 000:023.438   Looking for J-Link GUI Server exe at: C:\Program Files (x86)\SEGGER\JLink\JLinkGUIServer.exe
+T19BC 000:324.255   Failed to connect to J-Link GUI Server.
+T19BC 000:324.323 - 319.410ms returns "O.K."
+T19BC 000:324.349 JLINK_GetEmuCaps()
+T19BC 000:324.364 - 0.012ms returns 0xB9FF7BBF
+T19BC 000:324.378 JLINK_TIF_GetAvailable(...)
+T19BC 000:324.993 - 0.614ms
+T19BC 000:325.014 JLINK_SetErrorOutHandler(...)
+T19BC 000:325.025 - 0.011ms
+T19BC 000:325.079 JLINK_ExecCommand("ProjectFile = "C:\Users\JaCven yong\Desktop\模组梳理\AG_MODE\TVOC_STH_Pulse_V2.0\MDK-ARM\JLinkSettings.ini"", ...). 
+T19BC 000:335.082 - 10.005ms returns 0x00
+T19BC 000:338.154 JLINK_ExecCommand("Device = PY32F003x8", ...). 
+T19BC 000:340.787 - 2.608ms returns 0xFFFFFFFF
+T19BC 000:344.430 JLINK_ExecCommand("DisableConnectionTimeout", ...). 
+T19BC 000:344.485 - 0.002ms returns 0x01
+T19BC 000:344.498 JLINK_GetHardwareVersion()
+T19BC 000:344.510 - 0.011ms returns 97000
+T19BC 000:344.543 JLINK_GetDLLVersion()
+T19BC 000:344.551 - 0.008ms returns 79211
+T19BC 000:344.559 JLINK_GetOEMString(...)
+T19BC 000:344.568 JLINK_GetFirmwareString(...)
+T19BC 000:344.576 - 0.007ms
+T19BC 000:352.690 JLINK_GetDLLVersion()
+T19BC 000:352.732 - 0.041ms returns 79211
+T19BC 000:352.742 JLINK_GetCompileDateTime()
+T19BC 000:352.749 - 0.007ms
+T19BC 000:355.262 JLINK_GetFirmwareString(...)
+T19BC 000:355.292 - 0.029ms
+T19BC 000:357.867 JLINK_GetHardwareVersion()
+T19BC 000:357.888 - 0.020ms returns 97000
+T19BC 000:361.573 JLINK_GetSN()
+T19BC 000:361.613 - 0.039ms returns 609799999
+T19BC 000:363.853 JLINK_GetOEMString(...)
+T19BC 000:368.261 JLINK_TIF_Select(JLINKARM_TIF_SWD)
+T19BC 000:370.833 - 2.572ms returns 0x00
+T19BC 000:370.864 JLINK_HasError()
+T19BC 000:370.895 JLINK_SetSpeed(5000)
+T19BC 000:371.447 - 0.554ms
+T19BC 000:371.466 JLINK_GetId()
+T19BC 000:372.130   
+  ***** Error: 
+T19BC 000:372.150   No CPU core or target device has been selected. Please make sure at least the core J-Link shall connect to, is selected.
+T19BC 000:372.166 - 0.699ms returns 0x00000000
+T19BC 003:839.185 JLINK_Close()
+T19BC 003:851.256 - 12.071ms
+T19BC 003:851.292   
+T19BC 003:851.300   Closed
